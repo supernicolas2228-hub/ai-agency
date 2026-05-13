@@ -1,0 +1,11 @@
+services:
+  ai-agency-swarm:
+    build: .
+    container_name: ai-agency-swarm
+    restart: always
+    env_file:
+      - .env
+    volumes:
+      - ./logs:/app/logs
+      - ./keys:/app/keys
+    command: ["python", "swarm_pyrogram.py"]

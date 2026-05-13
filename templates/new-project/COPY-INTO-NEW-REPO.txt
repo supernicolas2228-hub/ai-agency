@@ -1,0 +1,5 @@
+Скопируй в новый GitHub-репозиторий:
+  README.md          -> переименуй/отредактируй под проект
+  .github/           -> целиком (pull_request_template.md + dependabot.yml)
+
+Полный текст стандартов: в монорепо ai-agency файл docs/repo-standards.md

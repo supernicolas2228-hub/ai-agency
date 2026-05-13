@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master, develop]
+  pull_request:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Byte-compile (syntax check)
+        run: |
+          python -m compileall -q \
+            core agents integrations \
+            orchestrator.py swarm_pyrogram.py remote_sync.py remote_exec.py test_rotation.py
+
+      - name: Placeholder keys for CI (repo does not ship real keys)
+        run: |
+          mkdir -p keys
+          printf '%s\n' 'test_key_1' 'test_key_2' 'test_key_3' > keys/openrouter.txt
+
+      - name: Key rotation smoke test
+        run: python test_rotation.py
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify Dockerfile builds
+        run: docker build -t ai-agency:ci .

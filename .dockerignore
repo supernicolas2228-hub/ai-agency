@@ -1,0 +1,9 @@
+# Smaller context; do not bake secrets into layers (use env/volumes at runtime)
+.env
+.env.*
+keys/
+logs/
+.git
+__pycache__/
+*.pyc
+.cursor/

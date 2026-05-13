@@ -1,0 +1,10 @@
+.env
+.env.bot.*
+keys/*
+!keys/README.md
+office_secrets.md
+multi-bot.env.local
+python_cache/
+__pycache__/
+*.pyc
+logs/
