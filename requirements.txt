@@ -1,6 +1,6 @@
 aiohttp==3.11.18
 python-dotenv==1.0.1
-python-telegram-bot==21.10
+python-telegram-bot==22.7
 google-api-python-client==2.172.0
 google-auth==2.40.3
 google-auth-oauthlib==1.2.2
