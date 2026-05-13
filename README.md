@@ -1,5 +1,7 @@
 # AI Agency: Telegram Swarm 24/7
 
+Репозиторий на GitHub: **https://github.com/supernicolas2228-hub/ai-agency**
+
 ## Что это
 Мультиагент в Telegram с общей памятью чата и ротацией ключей без потери прогресса.
 Агенты: `Gemini` SMM, `Claude` бизнес-SMM (+ смысловой «поиск»), `Claude Code`, `Cursor` (GPT).
