@@ -15,6 +15,9 @@
 - **Actions → CI** (`.github/workflows/ci.yml`): синтаксис Python, `test_rotation.py`, сборка Docker.
 - **Dependabot** (`.github/dependabot.yml`): еженедельные PR для **pip**, **GitHub Actions** и **Docker** base image.
 - **Шаблоны**: PR — `.github/pull_request_template.md`; баг — `.github/ISSUE_TEMPLATE/bug_report.md`; **SECURITY.md**.
+- **CODEOWNERS** — `.github/CODEOWNERS` (запрос ревью у `@supernicolas2228-hub` по умолчанию; при необходимости пополни командой).
+- **Dependabot auto-merge** — `.github/workflows/dependabot-auto-merge.yml` (только **patch/minor**). В репозитории включи **Settings → General → Allow auto-merge**, иначе workflow не доведёт слияние до конца.
+- **Ruff** — `ruff.toml` + шаг в **CI** (`ruff check` по `core`, `agents`, `integrations` и основным скриптам).
 
 После **push** на GitHub при желании в **Settings → Branches** включи правила для `main` (например обязательный успешный CI) — настраивается только в веб-интерфейсе, тариф бесплатный.
 

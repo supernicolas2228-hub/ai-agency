@@ -1,0 +1,3 @@
+# Запрос ревью по умолчанию для новых PR (можно добавить @username команды).
+# Документация: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+* @supernicolas2228-hub
