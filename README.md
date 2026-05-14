@@ -18,6 +18,8 @@
 
 После **push** на GitHub при желании в **Settings → Branches** включи правила для `main` (например обязательный успешный CI) — настраивается только в веб-интерфейсе, тариф бесплатный.
 
+Отдельно на диске (рядом с этой папкой): **`cf-pages-demo`** — минимальный сайт + **GitHub Action** деплоя на Cloudflare при push в `main` (в репо нужен секрет **`CLOUDFLARE_API_TOKEN`**). Подробности в `cf-pages-demo/README.md`.
+
 ## Основные файлы
 - `swarm_pyrogram.py` — главный оркестратор с `/status`, `/agents`, `/mode`.
 - `core/stateful_rotation.py` — hot-swap `KeyPool`, retry, сохранение state.
